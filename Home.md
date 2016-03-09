@@ -1,12 +1,17 @@
 ## Net Map Uygulaması Wiki Sayfasına Hoşgeldiniz!
+Burada uygulamayı nasıl kullanacağınıza dair içerikleri bulabileceksiniz.
 
-Bu uygulama ile netdata üzerinde oluşturduğunuz bir projeyi harita uygulamasına çevirebilirsiniz. Bunun için tek yapmanız gereken [Buradan](http://www.netdata.com) netdata'ya üye olarak yeni bir proje oluşturmak. Proje oluşturduktan sonra aşağıdaki ekranla karşılaşacaksınız ve verilerinize dışardan erişmek ve AccPo ile düzenleme yapmak için projenizi dışardan erişime açmanız gerekmektedir.
+Verilerinizi Netdata üzerinde tuttuktan sonra dilerseniz bu verileriniz üzerinde Ekleme/Silme/Güncelleme gibi işlemleri kolaylıkla ve Netdata'ya giriş yapmaksızın uygulamanız üzerinden yapabilirsiniz. Aşağıda genel olarak AccPo kullanımı anlatılmaktadır.
+### AccPo Oluşturma
+[Netdata](http://www.netdata.com) üzerinden giriş yaparak bir proje oluşturabilirsiniz. Projenizi oluşturduğunuzda aşağıdaki ekranla karşılaşacaksınız. Bu ekranda erişime aç sekmesini kullanarak projenizi dışarıdan erişime açabilirsiniz.
+![](http://www.netdata.com/UserFilesCenter1/d34afffc-1ecf-4e28-b4e4-4ce746776e3a/ProjectsCenter1/bcdacb2b-4121-4aa5-a4d4-990899480e83/FileCenter/Nerede_Ne_Var_Erişime_Aç.jpg)
 
-![](http://i63.tinypic.com/juwcxz.png)
+Projenizi dışarıdan erişime açtıktan sonra dışarıdan erişmek istediğiniz bölümleri bölüm isminin yanındaki mağaza iconuna tıklayarak erişme açabilirsiniz. Bölümü erişime açtıktan sonra bu Accpo ( Erişim Noktası)  sekmesine tıklayarak bu bölüm için bir Accpo ( Erişim Noktası) oluşturabilirsiniz
 
-Projenizi dışardan erişime açtıktan sonra aşağıdaki ekranla karşılaşacaksınız ve buradan bir AccPo oluşturabilirsiniz. Oluşturma işleminde sizden bu AccPo'yu ne için kullanacağınız sorulacaktır(Ekleme/Silme/Güncelleme) gibi seçimlerinizi yaptıktan sonra projeniz için bir API KEY otomatik olarak yaratılacaktır. Bu api key sayesinde verileriniz üzerinde istediğiniz işlemi gerçekleştirebilirsiniz.
+![enter image description here](http://www.netdata.com/UserFilesCenter1/d34afffc-1ecf-4e28-b4e4-4ce746776e3a/ProjectsCenter1/bcdacb2b-4121-4aa5-a4d4-990899480e83/FileCenter/Nerede_Ne_Var_B%C3%B6l%C3%BCm_Yay%C4%B1nla.jpg)
 
-![](http://i64.tinypic.com/ortt9g.png)
+Accpo sekmesine tıkladığınızda Accpo oluştur butonuna tıklayarak Accpo oluşturma işlemine başlayabilirsiniz. Oluşturma işleminde sizden bu AccPo'yu ne için kullanacağınız sorulacaktır(Ekleme/Silme/Güncelleme) gibi seçimlerinizi yaptıktan sonra projeniz için bir API KEY otomatik olarak yaratılacaktır. Bu api key sayesinde verileriniz üzerinde istediğiniz işlemi gerçekleştirebilirsiniz.
+![](http://www.netdata.com/UserFilesCenter1/d34afffc-1ecf-4e28-b4e4-4ce746776e3a/ProjectsCenter1/bcdacb2b-4121-4aa5-a4d4-990899480e83/FileCenter/Nerede_Ne_Var_Accpo_Oluştur.jpg)
 
 ### Veri Ekleme
 ```
@@ -75,5 +80,3 @@ SOAPAction: "http://tempuri.org/DeleteRecord"
   </soap:Body>
 </soap:Envelope>
 ```
-## ASP.NET 
-Asp.Net üzerinden AccPo kullanımına [Buradan](https://github.com/netdata-admin/NetMap/wiki/ASP.NET) ulaşabilirsiniz.
