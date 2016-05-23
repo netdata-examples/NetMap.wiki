@@ -60,7 +60,7 @@ string Content = @"<?xml version="1.0" encoding="utf-8"?>
 string url = "http://www.netdata.com/AccPo.asmx";
 string contentType = "text/xml; charset=utf-8";
 string method = "POST";
-string header = "SOAPAction: \"http://tempuri.org/InsertRecord\"";
+string header = "SOAPAction: \"http://tempuri.org/UpdateRecord\"";
 
 HttpWebRequest req = (HttpWebRequest)WebRequest.Create(url);
 req.Method = method;
@@ -92,7 +92,7 @@ string Content = @"<?xml version="1.0" encoding="utf-8"?>
 string url = "http://www.netdata.com/AccPo.asmx";
 string contentType = "text/xml; charset=utf-8";
 string method = "POST";
-string header = "SOAPAction: \"http://tempuri.org/InsertRecord\"";
+string header = "SOAPAction: \"http://tempuri.org/DeleteRecord\"";
 
 HttpWebRequest req = (HttpWebRequest)WebRequest.Create(url);
 req.Method = method;
